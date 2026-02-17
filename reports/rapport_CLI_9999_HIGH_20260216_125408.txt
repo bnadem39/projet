@@ -1,0 +1,115 @@
+================================================================================
+RAPPORT D'ANALYSE DE RISQUE DE FRAUDE
+================================================================================
+
+Client ID: CLI_9999_HIGH
+Date: 2026-02-16 12:54:08
+Généré par: Système AI d'Analyse de Risque v2.0
+
+────────────────────────────────────────────────────────────────────────────────
+📊 SYNTHÈSE EXECUTIVE
+────────────────────────────────────────────────────────────────────────────────
+
+Analyse Automatique - Risque CRITIQUE
+
+Score 87.3% avec 5 alerte(s)
+
+ÉVALUATION:
+Profil critique avec score 87.3%.
+
+DÉCISION RECOMMANDÉE: REJET
+NIVEAU D'URGENCE: HAUTE
+
+────────────────────────────────────────────────────────────────────────────────
+📈 DONNÉES SYSTÈME
+────────────────────────────────────────────────────────────────────────────────
+
+Score de Risque: 87.30%
+Classification: CRITIQUE
+
+Alertes (5):
+  • Retards paiement sévères (45.8j en moyenne)
+  • Instabilité extrême (0.87)
+  • Utilisation crédit critique (95.2%)
+  • Modifications profil suspectes (12 en 6 mois)
+  • Taux rejet transactions élevé (35%)
+
+Anomalies (3):
+  • Pic montants après modifications profil
+  • Transactions géographiquement incohérentes
+  • Pattern temporel suspect (nuit/weekend)
+
+Points Forts (1):
+  • Compte actif depuis 8 mois
+
+Profil Client:
+  • client_id: CLI_9999_HIGH
+  • avg_delay_days: 45.80
+  • payment_instability: 0.87
+  • credit_utilization: 95.20
+  • monthly_transaction_count: 3
+  • nb_modifs_profil: 12
+  • ratio_rejets: 0.35
+  • montant_moyen_transaction: 25000
+
+────────────────────────────────────────────────────────────────────────────────
+🔍 ANALYSE DÉTAILLÉE
+────────────────────────────────────────────────────────────────────────────────
+
+ALERTES:
+Analyse LLM non disponible
+
+COMPORTEMENT:
+Analyse LLM non disponible
+
+RED FLAGS FRAUDE:
+Analyse LLM non disponible
+
+ÉLÉMENTS ATTÉNUANTS:
+Analyse LLM non disponible
+
+────────────────────────────────────────────────────────────────────────────────
+💡 RECOMMANDATIONS
+────────────────────────────────────────────────────────────────────────────────
+
+ACTIONS IMMÉDIATES:
+  • Revue manuelle requise
+
+ACTIONS COURT TERME:
+  • Surveillance standard
+
+CONDITIONS DE RÉÉVALUATION:
+  • Changement score significatif
+
+────────────────────────────────────────────────────────────────────────────────
+📊 VISUALISATIONS SUGGÉRÉES
+────────────────────────────────────────────────────────────────────────────────
+
+Aucune
+
+────────────────────────────────────────────────────────────────────────────────
+⚖️  DÉCISION FINALE
+────────────────────────────────────────────────────────────────────────────────
+
+VERDICT:
+Décision auto: REJET
+
+JUSTIFICATION:
+Basé sur score uniquement
+
+NIVEAU DE CONFIANCE: FAIBLE
+
+PROCHAINES ÉTAPES:
+Transférer à analyste
+
+────────────────────────────────────────────────────────────────────────────────
+ℹ️  MÉTADONNÉES
+────────────────────────────────────────────────────────────────────────────────
+
+Modèle: FALLBACK (N/A)
+Généré: 2026-02-16T12:54:08.339856
+Client: N/A
+
+================================================================================
+FIN DU RAPPORT
+================================================================================

@@ -1,0 +1,116 @@
+================================================================================
+RAPPORT D'ANALYSE DE RISQUE DE FRAUDE
+================================================================================
+
+Client ID: CLI_TEST_001
+Date: 2026-02-16 12:52:44
+Généré par: Système AI d'Analyse de Risque v2.0
+
+────────────────────────────────────────────────────────────────────────────────
+📊 SYNTHÈSE EXECUTIVE
+────────────────────────────────────────────────────────────────────────────────
+
+Analyse Automatique - Risque CRITIQUE
+
+Score 83.7% avec 5 alerte(s)
+
+ÉVALUATION:
+Profil critique avec score 83.7%.
+
+DÉCISION RECOMMANDÉE: REJET
+NIVEAU D'URGENCE: HAUTE
+
+────────────────────────────────────────────────────────────────────────────────
+📈 DONNÉES SYSTÈME
+────────────────────────────────────────────────────────────────────────────────
+
+Score de Risque: 83.70%
+Classification: CRITIQUE
+
+Alertes (5):
+  • Retards de paiement importants (42.5 jours en moyenne)
+  • Instabilité financière élevée (0.78)
+  • Utilisation du crédit excessive (92.3%)
+  • Modifications du profil suspectes (8 modifications en 3 mois)
+  • Taux de rejet élevé (28%)
+
+Anomalies (3):
+  • Augmentation brutale des montants de transaction après modification du profil
+  • Transactions provenant de zones géographiques inhabituelles
+  • Activité nocturne suspecte
+
+Points Forts (2):
+  • Client depuis 10 mois
+  • Quelques paiements effectués à temps
+
+Profil Client:
+  • client_id: CLI_TEST_001
+  • avg_delay_days: 42.50
+  • payment_instability: 0.78
+  • credit_utilization: 92.30
+  • monthly_transaction_count: 5
+  • nb_modifs_profil: 8
+  • ratio_rejets: 0.28
+  • montant_moyen_transaction: 18500
+
+────────────────────────────────────────────────────────────────────────────────
+🔍 ANALYSE DÉTAILLÉE
+────────────────────────────────────────────────────────────────────────────────
+
+ALERTES:
+Analyse LLM non disponible
+
+COMPORTEMENT:
+Analyse LLM non disponible
+
+RED FLAGS FRAUDE:
+Analyse LLM non disponible
+
+ÉLÉMENTS ATTÉNUANTS:
+Analyse LLM non disponible
+
+────────────────────────────────────────────────────────────────────────────────
+💡 RECOMMANDATIONS
+────────────────────────────────────────────────────────────────────────────────
+
+ACTIONS IMMÉDIATES:
+  • Revue manuelle requise
+
+ACTIONS COURT TERME:
+  • Surveillance standard
+
+CONDITIONS DE RÉÉVALUATION:
+  • Changement score significatif
+
+────────────────────────────────────────────────────────────────────────────────
+📊 VISUALISATIONS SUGGÉRÉES
+────────────────────────────────────────────────────────────────────────────────
+
+Aucune
+
+────────────────────────────────────────────────────────────────────────────────
+⚖️  DÉCISION FINALE
+────────────────────────────────────────────────────────────────────────────────
+
+VERDICT:
+Décision auto: REJET
+
+JUSTIFICATION:
+Basé sur score uniquement
+
+NIVEAU DE CONFIANCE: FAIBLE
+
+PROCHAINES ÉTAPES:
+Transférer à analyste
+
+────────────────────────────────────────────────────────────────────────────────
+ℹ️  MÉTADONNÉES
+────────────────────────────────────────────────────────────────────────────────
+
+Modèle: FALLBACK (N/A)
+Généré: 2026-02-16T12:52:44.144588
+Client: N/A
+
+================================================================================
+FIN DU RAPPORT
+================================================================================

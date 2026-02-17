@@ -1,0 +1,71 @@
+{
+  "system_data": {
+    "client_id": "CLI_0001_LOW",
+    "risk_score": 15.7,
+    "risk_category": "FAIBLE",
+    "alert_count": 0,
+    "alerts": [
+      "Aucune alerte"
+    ],
+    "anomaly_count": 1,
+    "anomalies": [
+      "Légère augmentation fréquence transactions (+5%)"
+    ],
+    "strengths": [
+      "Paiements toujours à temps (retard moyen 2.1j)",
+      "Stabilité financière excellente (0.15)",
+      "Utilisation crédit saine (28.5%)",
+      "Profil stable (1 seule modification)",
+      "Faible taux rejet (2%)",
+      "Volume transactions régulier (45/mois)"
+    ],
+    "client_data": {
+      "client_id": "CLI_0001_LOW",
+      "avg_delay_days": 2.1,
+      "payment_instability": 0.15,
+      "credit_utilization": 28.5,
+      "monthly_transaction_count": 45,
+      "nb_modifs_profil": 1,
+      "ratio_rejets": 0.02,
+      "montant_moyen_transaction": 1200
+    }
+  },
+  "llm_analysis": {
+    "synthese_executive": {
+      "titre": "Analyse Automatique - Risque FAIBLE",
+      "resume_une_phrase": "Score 15.7% avec 0 alerte(s)",
+      "evaluation_risque_narrative": "Profil faible avec score 15.7%.",
+      "decision_recommandee": "APPROUVER",
+      "niveau_urgence": "MOYENNE"
+    },
+    "analyse_detaillee": {
+      "analyse_alertes": "Analyse LLM non disponible",
+      "analyse_comportementale": "Analyse LLM non disponible",
+      "red_flags_fraude": "Analyse LLM non disponible",
+      "elements_attenuants": "Analyse LLM non disponible"
+    },
+    "recommandations": {
+      "actions_immediates": [
+        "Revue manuelle requise"
+      ],
+      "actions_court_terme": [
+        "Surveillance standard"
+      ],
+      "conditions_reevaluation": [
+        "Changement score significatif"
+      ]
+    },
+    "decision_finale": {
+      "verdict": "Décision auto: APPROUVER",
+      "justification": "Basé sur score uniquement",
+      "niveau_confiance": "FAIBLE",
+      "prochaines_etapes": "Transférer à analyste"
+    },
+    "graphiques_suggeres": [],
+    "metadata": {
+      "generated_at": "2026-02-16T12:58:51.174322",
+      "provider": "FALLBACK",
+      "is_llm_analysis": false
+    }
+  }
+}

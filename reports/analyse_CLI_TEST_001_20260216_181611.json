@@ -1,0 +1,73 @@
+{
+  "system_data": {
+    "client_id": "CLI_TEST_001",
+    "risk_score": 83.7,
+    "risk_category": "CRITIQUE",
+    "alert_count": 5,
+    "alerts": [
+      "Retards de paiement importants (42.5 jours en moyenne)",
+      "Instabilité financière élevée (0.78)",
+      "Utilisation du crédit excessive (92.3%)",
+      "Modifications du profil suspectes (8 modifications en 3 mois)",
+      "Taux de rejet élevé (28%)"
+    ],
+    "anomaly_count": 3,
+    "anomalies": [
+      "Augmentation brutale des montants de transaction après modification du profil",
+      "Transactions provenant de zones géographiques inhabituelles",
+      "Activité nocturne suspecte"
+    ],
+    "strengths": [
+      "Client depuis 10 mois",
+      "Quelques paiements effectués à temps"
+    ],
+    "client_data": {
+      "client_id": "CLI_TEST_001",
+      "avg_delay_days": 42.5,
+      "payment_instability": 0.78,
+      "credit_utilization": 92.3,
+      "monthly_transaction_count": 5,
+      "nb_modifs_profil": 8,
+      "ratio_rejets": 0.28,
+      "montant_moyen_transaction": 18500
+    }
+  },
+  "llm_analysis": {
+    "synthese_executive": {
+      "titre": "Analyse Automatique - Risque CRITIQUE",
+      "resume_une_phrase": "Score 83.7% avec 5 alerte(s)",
+      "evaluation_risque_narrative": "Profil critique avec score 83.7%.",
+      "decision_recommandee": "REJET",
+      "niveau_urgence": "HAUTE"
+    },
+    "analyse_detaillee": {
+      "analyse_alertes": "Analyse LLM non disponible",
+      "analyse_comportementale": "Analyse LLM non disponible",
+      "red_flags_fraude": "Analyse LLM non disponible",
+      "elements_attenuants": "Analyse LLM non disponible"
+    },
+    "recommandations": {
+      "actions_immediates": [
+        "Revue manuelle requise"
+      ],
+      "actions_court_terme": [
+        "Surveillance standard"
+      ],
+      "conditions_reevaluation": [
+        "Changement score significatif"
+      ]
+    },
+    "decision_finale": {
+      "verdict": "Décision auto: REJET",
+      "justification": "Basé sur score uniquement",
+      "niveau_confiance": "FAIBLE",
+      "prochaines_etapes": "Transférer à analyste"
+    },
+    "graphiques_suggeres": [],
+    "metadata": {
+      "generated_at": "2026-02-16T18:16:11.905436",
+      "provider": "FALLBACK",
+      "is_llm_analysis": false
+    }
+  }
+}
